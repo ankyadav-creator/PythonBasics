@@ -1,0 +1,11 @@
+"""
+Simple test script for Array_Logics
+"""
+
+def main():
+	print("for testing")
+
+
+if __name__ == "__main__":
+	main()
+
